@@ -55,3 +55,7 @@ Admin password ta Admin Panel > Password tab theke bodle niben.
 ## Ager version er data rakhte chaile
 
 Purono folder er `quiz.db` file ta copy kore notun `QuizMaster` folder e rakhun. Ager roll number tai ekhon username.
+
+## Project Report
+
+[Download Project Report (PDF)](https://github.com/Tarikul-Joy/QuizMaster/raw/main/QuizMaster-Project-Report.pdf)
